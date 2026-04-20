@@ -1,6 +1,7 @@
 
 
-//Program to 
+//Program to Generate the Fibonacci sequence up to N terms. 
+//                  Ratnesh Rastogi
 
 import java.util.*;
 
